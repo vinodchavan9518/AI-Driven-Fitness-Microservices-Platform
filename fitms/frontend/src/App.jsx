@@ -75,7 +75,7 @@ function Nutrition({ email }) {
   }
   return (
     <>
-      <img className="food" src="/food.jpg" alt="Oats, eggs, chicken, banana and protein shake" />
+      <img className="food" src={import.meta.env.BASE_URL + "food.jpg"} alt="Oats, eggs, chicken, banana and protein shake" />
       <section className="card center">
         <h3>Today’s calories eaten</h3>
         <div className="timer">{total}</div>
@@ -392,7 +392,7 @@ function App({ email, onLogout }) {
           </form>
           {table}
         </>}
-        {page === 'AI Insights' && <div className="two"><section className="card center"><img className="robot" src="/coach.jpg" alt="AI coach robot" /><h3>Your AI Coach</h3></section>{ai}</div>}
+        {page === 'AI Insights' && <div className="two"><section className="card center"><img className="robot" src={import.meta.env.BASE_URL + "coach.jpg"} alt="AI coach robot" /><h3>Your AI Coach</h3></section>{ai}</div>}
         {page === 'Goals' && goals.map(([n, v, g]) => (
           <section className="card" key={n}>
             <div className="row"><b>{n}</b><span>{v} of {g}</span></div>
@@ -435,7 +435,7 @@ function Landing({ onStart }) {
           <button onClick={() => onStart(true)}>Get Started →</button>
           <button className="outline" onClick={() => go('features')}>Learn More</button>
         </div>
-        <img src="/landing.jpg" alt="Woman jogging and checking her watch" />
+        <img src={import.meta.env.BASE_URL + "landing.jpg"} alt="Woman jogging and checking her watch" />
       </section>
       <section className="icons" id="features">
         {[['🤖', 'AI Coach'], ['📈', 'Track Progress'], ['🥗', 'Nutrition Log'], ['🎯', 'Weekly Goals']].map(([i, t]) => (
@@ -481,7 +481,7 @@ function Login({ onLogin, signup, onBack }) {
     <div className="login">
       <div className="hero">
         <button className="link logo" onClick={onBack}>🏋️ FitAI</button>
-        <img className="figure" src="/runner.jpg" alt="Man running" />
+        <img className="figure" src={import.meta.env.BASE_URL + "runner.jpg"} alt="Man running" />
       </div>
       <div className="panel">
         <form className="box" onSubmit={submit}>
