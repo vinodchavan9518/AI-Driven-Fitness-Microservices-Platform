@@ -448,7 +448,7 @@ function Landing({ onStart }) {
           <p>Save a workout and get a short tip about it.</p>
           <button onClick={() => onStart(true)}>Try it</button>
         </div>
-        <img className="robot" src="/coach.jpg" alt="AI coach robot" />
+        <img className="robot" src="coach.jpg" alt="AI coach robot" />
       </section>
       <h2 className="title" id="how">How to use FitAI</h2>
       <section className="features">
